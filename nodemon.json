@@ -1,0 +1,6 @@
+{
+  "watch": ["serveur.js", "routes/", "modules/"],
+  "ext": "js,json,html",
+  "ignore": ["data/", "public/"],
+  "exec": "node serveur.js"
+}
